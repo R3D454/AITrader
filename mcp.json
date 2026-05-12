@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["tsx", "mcp-server/index.ts"],
+      "env": {},
+      "description": "Playwright browser automation for AI assistants"
+    }
+  }
+}
