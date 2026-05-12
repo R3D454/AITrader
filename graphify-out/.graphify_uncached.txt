@@ -1,0 +1,10 @@
+C:\Users\Henry\programming\AITrader\react-router.config.ts
+C:\Users\Henry\programming\AITrader\vite.config.ts
+C:\Users\Henry\programming\AITrader\app\root.tsx
+C:\Users\Henry\programming\AITrader\app\routes.ts
+C:\Users\Henry\programming\AITrader\app\routes\home.tsx
+C:\Users\Henry\programming\AITrader\app\welcome\welcome.tsx
+C:\Users\Henry\programming\AITrader\AGENTS.md
+C:\Users\Henry\programming\AITrader\README.md
+C:\Users\Henry\programming\AITrader\app\welcome\logo-dark.svg
+C:\Users\Henry\programming\AITrader\app\welcome\logo-light.svg
