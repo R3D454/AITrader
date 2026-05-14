@@ -9,7 +9,7 @@ const config: PlaywrightTestConfig = {
   },
   use: {
     trace: "on-first-retry",
-    headless: false,
+    headless: !!process.env.CI,
     viewport: { width: 1280, height: 800 },
   },
   reporter: [["html", { output: "test-results" }]],

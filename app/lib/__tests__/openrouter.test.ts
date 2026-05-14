@@ -10,7 +10,8 @@ describe("OpenRouterClient", () => {
   it("should have default free models list", () => {
     const client = new OpenRouterClient("test-api-key");
     const models = client.getFreeModels();
-    expect(models).toContain("google/gemini-2.0-flash-exp:free");
+    expect(models.length).toBeGreaterThan(0);
+    expect(models).toContain("openai/gpt-oss-120b:free");
   });
 
   it("should have available model providers", () => {

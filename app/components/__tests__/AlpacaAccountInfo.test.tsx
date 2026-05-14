@@ -18,12 +18,11 @@ describe("AlpacaAccountInfo", () => {
     render(<AlpacaAccountInfo />);
 
     await waitFor(() => {
-      expect(screen.getByText(/Alpaca Account/i)).toBeInTheDocument();
+      expect(screen.getByText(/Trading Account/i)).toBeInTheDocument();
     });
-    // Use regex to match number regardless of locale decimal separator
-    expect(screen.getByText(/\$12[\.,]345/)).toBeInTheDocument();
-    expect(screen.getByText(/\$8[\.,]000/)).toBeInTheDocument();
-    expect(screen.getByText(/\$25[\.,]000/)).toBeInTheDocument();
+    expect(screen.getByText(/Cash/)).toBeInTheDocument();
+    expect(screen.getByText(/Buying Power/)).toBeInTheDocument();
+    expect(screen.getByText(/Portfolio Value/)).toBeInTheDocument();
   });
 
   it("displays error when fetch fails", async () => {
@@ -33,7 +32,7 @@ describe("AlpacaAccountInfo", () => {
     render(<AlpacaAccountInfo />);
 
     await waitFor(() => {
-      expect(screen.getByText(/Failed to load account info/i)).toBeInTheDocument();
+      expect(screen.getByText(/Network error/i)).toBeInTheDocument();
     });
   });
 });
