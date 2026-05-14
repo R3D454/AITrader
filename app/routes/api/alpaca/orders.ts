@@ -4,6 +4,7 @@ const alpaca = new Alpaca({
   keyId: process.env.ALPACA_API_KEY!,
   secretKey: process.env.ALPACA_SECRET_KEY!,
   baseUrl: process.env.ALPACA_BASE_URL || "https://paper-api.alpaca.markets",
+  dataBaseUrl: process.env.ALPACA_DATA_URL || "https://data.alpaca.markets",
   retryOnError: false,
 });
 

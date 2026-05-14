@@ -6,6 +6,7 @@ export default [
   route("api/alpaca/quote/:ticker", "routes/api/alpaca/quote.ts"),
   route("api/alpaca/orders", "routes/api/alpaca/orders.ts"),
   route("api/alpaca/positions", "routes/api/alpaca/positions.ts"),
+  route("api/test-alpaca", "routes/api/test-alpaca.ts"),
   route("api/indicators", "routes/api/indicators.ts"),
   route("api/analyze", "routes/api/analyze.ts"),
   route("api/stocks", "routes/api/stocks/index.ts"),
