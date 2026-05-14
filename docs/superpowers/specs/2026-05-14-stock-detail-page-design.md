@@ -19,11 +19,14 @@
 ├── Stock Header (ticker, current price)
 ├── TradingView Chart (full width)
 ├── Position Card (quantity, avg cost, current value)
+│   - Styled card with gray-900 headings, gray-600 text
 ├── Orders Table (recent orders with status)
-├── Trading Graph Results (expandable sections)
-│   ├── Analyst Reports (fundamentals, technical, sentiment)
-│   ├── Debate Summary
-│   └── Final Decision
+│   - Table with Side (green/red), Qty, Status, Filled Price, Filled At
+│   - Empty state shows "No orders found for {ticker}"
+└── Trading Graph Results (expandable sections)
+    ├── Analyst Reports (fundamentals, technical, sentiment)
+    ├── Debate Summary
+    └── Final Decision
 ```
 
 ## Data Sources
