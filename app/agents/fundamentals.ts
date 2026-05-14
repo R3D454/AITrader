@@ -11,7 +11,7 @@ export class FundamentalsAnalyst {
 
   constructor(client: OpenRouterClient, config?: FundamentalsConfig) {
     this.client = client;
-    this.model = config?.model ?? "google/gemini-2.0-flash-exp:free";
+    this.model = config?.model ?? "openai/gpt-oss-120b:free";
   }
 
   getModel(): string {

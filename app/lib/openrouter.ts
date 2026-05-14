@@ -9,20 +9,21 @@ type OpenRouterConfig = {
 };
 
 export class OpenRouterClient {
-  private apiKey: string;
-  private baseURL: string;
-  private defaultModel: string;
-  private freeModels = [
-    "google/gemini-2.0-flash-exp:free",
-    "deepseek/deepseek-chat:free",
-    "meta/llama-3.3-70b-instruct:free",
-  ];
-  private providers = ["openai", "google", "anthropic", "deepseek", "meta", "xai"];
+   private apiKey: string;
+   private baseURL: string;
+   private defaultModel: string;
+   private freeModels = [
+     "openai/gpt-oss-120b:free",
+     "openrouter/free",
+     "deepseek/deepseek-chat:free",
+     "meta/llama-3.3-70b-instruct:free",
+   ];
+   private providers = ["openai", "google", "anthropic", "deepseek", "meta", "xai"];
 
   constructor(apiKey: string, config?: OpenRouterConfig) {
     this.apiKey = apiKey;
     this.baseURL = config?.baseURL ?? "https://openrouter.ai/api/v1";
-    this.defaultModel = config?.defaultModel ?? "google/gemini-2.0-flash-exp:free";
+    this.defaultModel = config?.defaultModel ?? "openai/gpt-oss-120b:free";
   }
 
   getFreeModels(): string[] {

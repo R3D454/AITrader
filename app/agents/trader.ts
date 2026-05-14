@@ -11,7 +11,7 @@ export class Trader {
 
   constructor(client: OpenRouterClient, model?: string) {
     this.client = client;
-    this.model = model ?? "google/gemini-2.0-flash-exp:free";
+    this.model = model ?? "openai/gpt-oss-120b:free";
   }
 
   async decide(
