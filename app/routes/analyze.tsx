@@ -87,13 +87,19 @@ export default function Analyze() {
           <form onSubmit={runAnalysis} className="flex gap-4">
             <div>
               <label className="block text-sm font-medium text-gray-700 mb-1">Ticker</label>
-              <input
+<input
                 type="text"
                 value={state.ticker}
                 onChange={(e) => setState((s) => ({ ...s, ticker: e.target.value.toUpperCase() }))}
                 placeholder="AAPL"
-                className="border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 text-gray-900"
+                className="border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-2 focus:ring-blue-500 text-gray-900 placeholder-gray-500"
                 required
+              />
+              <input
+                type="date"
+                value={state.date}
+                onChange={(e) => setState((s) => ({ ...s, date: e.target.value }))}
+                className="border border-gray-300 rounded-lg px-4 py-2.5 focus:ring-2 focus:ring-blue-500 text-gray-900"
               />
             </div>
             <div>
