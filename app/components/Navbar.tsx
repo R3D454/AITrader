@@ -19,6 +19,12 @@ export default function Navbar() {
           >
             Stocks
           </Link>
+          <Link 
+            to="/analyze" 
+            className="text-gray-600 hover:text-blue-600 font-medium transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-0.5 after:bg-blue-600 after:transition-all hover:after:w-full"
+          >
+            Analyze
+          </Link>
         </div>
       </div>
     </nav>
