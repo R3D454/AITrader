@@ -9,6 +9,7 @@ export default [
   route("api/indicators", "routes/api/indicators.ts"),
   route("api/analyze", "routes/api/analyze.ts"),
   route("api/stocks", "routes/api/stocks/index.ts"),
+  route("api/stocks/most-actives", "routes/api/stocks/most-actives.ts"),
   route("stocks", "routes/stocks.tsx"),
   route("analyze", "routes/analyze.tsx"),
   route("analyze/:ticker", "routes/analyze.ticker.tsx"),
